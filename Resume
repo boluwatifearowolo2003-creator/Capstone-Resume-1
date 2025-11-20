@@ -1,0 +1,39 @@
+<a href="./resume.html"><img src="./boluwa.JPG" height = "200" alt=""></a>
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Resume</title>
+  </head>
+  <body>
+    <h1>My Resume</h1>
+    <hr />
+    <a href="./boluwa.JPG">
+      <img src="./boluwa.JPG " height="200px" /></a
+    >
+    <h2>Summary</h2>
+    <p>
+      Hello, here! I am Boluwatife Hellen Arowolo. A Web Developer- still
+      learning from Angela Yu from Udemy
+    </p>
+
+    <h2>Education</h2>
+    <p>
+      Primary School: St. Andrew's Primary School, Ilara-Mokin, Ondo-State,
+      Nigeria.
+      <br />
+      Secondary School: The Apostolic High School, Ilara-Mokin, Ondo-State,
+      Nigeria.
+      <br />
+      University: Currently studying Computer Engineering at Cyprus West
+      University, Northern Cyprus, Turkey.
+    </p>
+
+    <h2>Work Experience</h2>
+    <p>I'll be back soon....</p>
+
+    <h2>Skills</h2>
+    <p>Developing HTML skill</p>
+  </body>
+</html>
